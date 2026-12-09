@@ -26,7 +26,7 @@ import net.proteanit.sql.DbUtils;
  */
 
 /**
- *
+ * hello evryone
  * @author Hyrex
  */
 public class Allowance extends javax.swing.JFrame {
